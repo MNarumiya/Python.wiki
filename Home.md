@@ -1,5 +1,3 @@
-Welcome to the Python wiki!
-
 Pythonについてのnoteページ
 
-- Pythonで音を作る
+- [Pythonで音を作る](python_sound_create)
