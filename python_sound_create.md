@@ -55,7 +55,7 @@ from synthesizer import Synthesizer, Waveform, Writer
 # コマンドライン引数用
 import sys
 
-def create_sin():
+def create_sin_sound():
     args = sys.argv
 
     if (len(args) < 1):
@@ -72,6 +72,6 @@ def create_sin():
     writer.write_wave("sine.wav", wave)
 
 if __name__ == '__main__':
-    create_sin()
+    create_sin_sound()
 
 ```
