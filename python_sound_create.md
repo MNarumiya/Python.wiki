@@ -75,3 +75,6 @@ if __name__ == '__main__':
     create_sin_sound()
 
 ```
+
+## 参考
+- [Python で音楽を作って楽しもう Qita](https://qiita.com/yura/items/e5c6e9527215e0e0524a)
